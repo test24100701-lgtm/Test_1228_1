@@ -76,4 +76,8 @@ public class CurrencyRateAPI {
     public String qaSyncCheck() {
         return "qa-20261229";
     }
+    
+    public String qaAppCheck() {
+        return "github-app";
+    }
 }
