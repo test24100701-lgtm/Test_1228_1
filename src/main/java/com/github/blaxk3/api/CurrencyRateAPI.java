@@ -72,4 +72,8 @@ public class CurrencyRateAPI {
     public String convert(String foreignCurrency1, String foreignCurrency2, BigDecimal amount) throws MalformedURLException, URISyntaxException {
         return getJsonObject(new java.net.URI(getURL() + "/pair/" + foreignCurrency1 + "/" + foreignCurrency2 + "/" + amount).toURL()).get("conversion_result").toString();
     }
+    
+    public String qaSyncCheck() {
+        return "qa-20261229";
+    }
 }
